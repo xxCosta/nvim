@@ -7,9 +7,6 @@ return {
     "MunifTanjim/nui.nvim",
   },
   lazy = false,
-  config = function(_)
-    vim.keymap.set("n", "<leader>rw", ":Neotree position=current<CR>")
-  end,
   opts = {
     filesystem = {
       filtered_items = {
@@ -25,4 +22,8 @@ return {
       },
     }
   },
+  config = function(_, opts)
+    require('neo-tree').setup(opts)
+    vim.keymap.set("n", "<leader>rw", ":Neotree position=current toggle <CR>")
+  end,
 }
