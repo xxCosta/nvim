@@ -44,8 +44,8 @@ vim.keymap.set("n", "th", ":split|:resize -8| te <CR>")
 
 vim.keymap.set("n", "<A-h>", ":vert res +5 <CR>", { desc = "+5 vert resize" })
 vim.keymap.set("n", "<A-l>", ":vert res -5 <CR>", { desc = "-5 vertresize" })
-vim.keymap.set("n", "<A-h>", ":res +5 <CR>", { desc = "+5 resize" })
-vim.keymap.set("n", "<A-l>", ":res -5 <CR>", { desc = "-5 resize" })
+vim.keymap.set("n", "<A-j>", ":res +5 <CR>", { desc = "+5 resize" })
+vim.keymap.set("n", "<A-k>", ":res -5 <CR>", { desc = "-5 resize" })
 
 
 vim.keymap.set('t', 'jk', [[<C-\><C-n>]], { desc = 'Exit terminal mode' })
