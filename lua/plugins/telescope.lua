@@ -8,7 +8,20 @@ return {
       "nvim-tree/nvim-web-devicons",
       { 'nvim-telescope/telescope-fzf-native.nvim', build = 'make' },
     },
-    config = function()
+    opts = {
+      defaults = {
+        sorting_strategy = "ascending",
+        layout_config = {
+          horizontal = {
+            prompt_position = "top",
+            height = 0.6,
+            preview_width = 0.6
+          }
+        }
+      }
+    },
+    config = function(_, opts)
+      require('telescope').setup(opts)
       local builtin = require('telescope.builtin')
       vim.keymap.set('n', '<leader>ff',
         function()
