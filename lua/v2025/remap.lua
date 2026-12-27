@@ -35,13 +35,21 @@ vim.keymap.set("n", "zh", "10zh", { noremap = true, silent = true })
 -- vim.keymap.set("n", "tc", ":tabclose<CR>")
 
 -- windows
+vim.opt.equalalways = false
+
 vim.keymap.set("n", "sv", ":vs splitright=true <CR>")
 vim.keymap.set("n", "sh", ":split splitbelow=true <CR>")
 vim.keymap.set("n", "tv", ":vs | te <CR>")
 vim.keymap.set("n", "th", ":split|:resize -8| te <CR>")
-vim.opt.equalalways = false
+
+vim.keymap.set("n", "<A-h>", ":vert res +5 <CR>", { desc = "+5 vert resize" })
+vim.keymap.set("n", "<A-l>", ":vert res -5 <CR>", { desc = "-5 vertresize" })
+vim.keymap.set("n", "<A-h>", ":res +5 <CR>", { desc = "+5 resize" })
+vim.keymap.set("n", "<A-l>", ":res -5 <CR>", { desc = "-5 resize" })
+
 
 vim.keymap.set('t', 'jk', [[<C-\><C-n>]], { desc = 'Exit terminal mode' })
 
+--buffer stuff
 vim.keymap.set("n", "[b", ":bprev <CR>")
 vim.keymap.set("n", "]b", ":bnext <CR>")
