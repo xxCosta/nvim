@@ -16,7 +16,6 @@ return {
             'buffers',
             buffers_color = {
               active = { fg = '#1e1e2e', bg = '#f5c2e7', gui = 'bold' },
-              inactive = { fg = 'Black', bg = 'pink', gui = 'bold' }
             }
           }
         },
